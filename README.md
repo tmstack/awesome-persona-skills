@@ -130,6 +130,7 @@
 - [仓颉.skill](https://github.com/kangarooking/cangjie-skill) - 把书、长视频、播客里的方法论，蒸馏成可调用的 AI Skills
 - [YYLO Skills.skill](https://github.com/yylo-dev/yylo-skills) - 面向编码 Agent 的任务编排技能合集：看板任务管理、项目理解、计划拆解与 Ralph 自主执行循环，驱动 Claude Code 类 CLI 全流程交付任务
 - [中国专利.skill](https://github.com/handsomestWei/patent-disclosure-skill) - 专利点挖掘、交底书（发明/实用/外观）与申请文件编写；按图或权要等多条件检索；通俗解读专利和地图探索；审查政策解读；辅助审查答复
+- [HealthVietnam.skill](https://github.com/healthvietnam/healthvietnam.com) - 5 个循证医学检索、化验单解读、WHO 亚太营养规划、孕产睡眠与 8 语言东南亚健康导航 Agent Skills，接入零鉴权 Remote MCP 服务（41 项临床计算器及 15 语言健康指南）
 
 ---
 

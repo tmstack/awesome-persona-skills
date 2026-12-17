@@ -126,6 +126,7 @@ Don't just steam buns to prove a point — while you're at it, distill the peopl
 - [Cangjie.skill](https://github.com/kangarooking/cangjie-skill) - Distill methodologies from books, long videos, and podcasts into callable AI Skills
 - [YYLO Skills.skill](https://github.com/yylo-dev/yylo-skills) - Task-orchestration skills for coding agents: Kanban task management, project understanding, planning, and an autonomous execution loop that together drive Claude Code-style CLIs to deliver tasks end to end
 - [PatentDisclosure.skill](https://github.com/handsomestWei/patent-disclosure-skill) - Mine patentable ideas, draft disclosure documents (invention/utility model/design) and application files; multi-condition search by figures or claims; plain-language patent reading and landscape exploration; examination policy interpretation; office action response assistance
+- [HealthVietnam.skill](https://github.com/healthvietnam/healthvietnam.com) - Five evidence-based medical Q&A, lab interpretation, WHO Asia-Pacific nutrition, maternal/sleep wellness, and Southeast Asia multilingual health Agent Skills backed by a zero-auth Remote MCP server (41 clinical calculators/screeners & 15-language health guides)
 
 ## 🧠 One-Line Philosophy
 
