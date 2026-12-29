@@ -35,7 +35,6 @@
 ### 职场与学术
 
 - [同事.skill](https://github.com/titanwings/colleague-skill) - 将冰冷的离别化为温暖的 Skill
-- [老板.skill](https://github.com/vogtsw/boss-skills) - 把老板的聊天记录、会议纪要、批注和项目材料蒸馏成 Skill
 - [导师.skill](https://github.com/ybq22/supervisor) - 导师不回答你？那就把导师变成秒回消息的导师
 - [大学老师.skill](https://github.com/CommitHu502Craft/professor-skill) - 老师不划重点，那就自己造一个会划重点的老师
 - [师兄.skill](https://github.com/zhanghaichao520/senpai-skill) - 把毕业的大师兄蒸馏成一个能继续开组会、骂醒你、顺手救火的 AI Skill
